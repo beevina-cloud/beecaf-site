@@ -1,0 +1,15 @@
+[
+  {"ma":"BEECAF","loai":"phan-mem","danhmuc":"Phần mềm","ten":"BeeCAF · Quay & chụp màn hình theo khung","mota":"Tiện ích Chrome/Edge: quay theo khung chữ nhật, tròn, lục giác. AI phụ đề, dịch, tóm tắt ngay trên máy.","gia":79000,"anh":"assets/img/beecaf-ui-1.webp","link":"beecaf.html","noibat":true},
+  {"ma":"BV-APP-NEXT","loai":"phan-mem","danhmuc":"Phần mềm","ten":"Ứng dụng BEEVINA tiếp theo","mota":"Đang phát triển. Đăng ký nhận tin để dùng thử sớm và nhận ưu đãi người dùng đầu tiên.","bieutuong":"🐝","link":"#dang-ky","noibat":true},
+
+  {"ma":"MIC-01","loai":"affiliate","danhmuc":"Quay video","ten":"Micro cài áo không dây","mota":"Thu tiếng rõ khi quay hướng dẫn, livestream, TikTok. Cắm USB-C hoặc Lightning.","bieutuong":"🎙️","san":"Shopee","link":"","noibat":true,"ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"CAM-01","loai":"affiliate","danhmuc":"Quay video","ten":"Webcam Full HD 1080p","mota":"Hình mặt người sắc nét cho khung camera của BeeCAF, họp online, dạy học.","bieutuong":"📷","san":"Shopee","link":"","noibat":true,"ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"LIGHT-01","loai":"affiliate","danhmuc":"Quay video","ten":"Đèn LED ring kèm giá đỡ điện thoại","mota":"Ánh sáng đều, 3 chế độ màu. Hợp quay video bán hàng và livestream.","bieutuong":"💡","san":"Lazada","link":"","noibat":true,"ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"HUB-01","loai":"affiliate","danhmuc":"Phụ kiện máy tính","ten":"Hub USB-C 7 trong 1","mota":"Thêm cổng HDMI 4K, USB, thẻ nhớ cho laptop mỏng.","bieutuong":"🔌","san":"Shopee","link":"","noibat":true,"ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"MOUSE-01","loai":"affiliate","danhmuc":"Phụ kiện máy tính","ten":"Chuột không dây im lặng","mota":"Bấm êm, pin lâu, kết nối Bluetooth và USB.","bieutuong":"🖱️","san":"Lazada","link":"","ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"STAND-01","loai":"dropship","danhmuc":"Phụ kiện máy tính","ten":"Giá đỡ laptop nhôm gấp gọn","mota":"Nâng màn hình ngang tầm mắt, tản nhiệt tốt. Giao tận nhà, kiểm hàng rồi thanh toán.","bieutuong":"💻","noibat":true,"ghichu":"MẪU: thay bằng hàng từ nhà cung cấp thật"},
+  {"ma":"EAR-01","loai":"affiliate","danhmuc":"Âm thanh","ten":"Tai nghe chống ồn chủ động","mota":"Tập trung làm việc, nghe rõ khi dựng video.","bieutuong":"🎧","san":"Shopee","link":"","ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"SPK-01","loai":"dropship","danhmuc":"Âm thanh","ten":"Loa Bluetooth mini chống nước","mota":"Nhỏ gọn, pin 10 giờ. Giao tận nhà toàn quốc.","bieutuong":"🔊","ghichu":"MẪU: thay bằng hàng từ nhà cung cấp thật"},
+  {"ma":"SMART-01","loai":"affiliate","danhmuc":"Nhà thông minh","ten":"Camera wifi trong nhà xoay 360°","mota":"Xem nhà qua điện thoại, đàm thoại 2 chiều, báo chuyển động.","bieutuong":"🏠","san":"Lazada","link":"","ghichu":"MẪU: thay link affiliate thật"},
+  {"ma":"SMART-02","loai":"dropship","danhmuc":"Nhà thông minh","ten":"Ổ cắm thông minh hẹn giờ","mota":"Bật tắt thiết bị từ xa bằng điện thoại, hẹn giờ, đo điện năng.","bieutuong":"⚡","ghichu":"MẪU: thay bằng hàng từ nhà cung cấp thật"}
+]
